@@ -16,6 +16,13 @@ ENV/
 # Environment variables & secrets
 .env
 .env.*
+!.env.example
+
+# Local SQLite database & pytest cache
+*.db
+*.db-shm
+*.db-wal
+.pytest_cache/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/

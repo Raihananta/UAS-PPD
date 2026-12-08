@@ -1,0 +1,14 @@
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+uts_notebook.ipynb
+backend/storage/*.db
+backend/storage/*.db-shm
+backend/storage/*.db-wal
+backend/.env
+.env
+.DS_Store

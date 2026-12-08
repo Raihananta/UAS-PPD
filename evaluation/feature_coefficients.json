@@ -1,0 +1,263 @@
+{
+  "intercept_lr": 0.005460084598632045,
+  "features": [
+    {
+      "feature": "ma_gap_3",
+      "lr_coefficient": -0.034103025143878044,
+      "abs_lr_coefficient": 0.034103025143878044,
+      "rf_importance": 0.07420858844712656
+    },
+    {
+      "feature": "chg_2m",
+      "lr_coefficient": 0.02696629608918976,
+      "abs_lr_coefficient": 0.02696629608918976,
+      "rf_importance": 0.04442042332011915
+    },
+    {
+      "feature": "c_South Sudan",
+      "lr_coefficient": 0.025526788709644543,
+      "abs_lr_coefficient": 0.025526788709644543,
+      "rf_importance": 0.006358067319203909
+    },
+    {
+      "feature": "ma_gap_12",
+      "lr_coefficient": -0.019246225453680054,
+      "abs_lr_coefficient": 0.019246225453680054,
+      "rf_importance": 0.03929153548514059
+    },
+    {
+      "feature": "chg_1m",
+      "lr_coefficient": 0.01798696712781996,
+      "abs_lr_coefficient": 0.01798696712781996,
+      "rf_importance": 0.11177937344190525
+    },
+    {
+      "feature": "c_Sudan",
+      "lr_coefficient": 0.012124109640382862,
+      "abs_lr_coefficient": 0.012124109640382862,
+      "rf_importance": 0.008393944908749066
+    },
+    {
+      "feature": "chg_12m",
+      "lr_coefficient": 0.009921849297978206,
+      "abs_lr_coefficient": 0.009921849297978206,
+      "rf_importance": 0.06288486827012683
+    },
+    {
+      "feature": "c_Iraq",
+      "lr_coefficient": -0.008450748187154047,
+      "abs_lr_coefficient": 0.008450748187154047,
+      "rf_importance": 6.448832996416532e-05
+    },
+    {
+      "feature": "ma_gap_6",
+      "lr_coefficient": 0.007689956909137767,
+      "abs_lr_coefficient": 0.007689956909137767,
+      "rf_importance": 0.06814229160706212
+    },
+    {
+      "feature": "c_Cameroon",
+      "lr_coefficient": -0.0075398559840581586,
+      "abs_lr_coefficient": 0.0075398559840581586,
+      "rf_importance": 2.8213563203870294e-06
+    },
+    {
+      "feature": "chg_6m",
+      "lr_coefficient": 0.007047653670529454,
+      "abs_lr_coefficient": 0.007047653670529454,
+      "rf_importance": 0.035333235404435046
+    },
+    {
+      "feature": "c_Lao PDR",
+      "lr_coefficient": -0.005981932674961446,
+      "abs_lr_coefficient": 0.005981932674961446,
+      "rf_importance": 1.7594838718038795e-05
+    },
+    {
+      "feature": "c_Afghanistan",
+      "lr_coefficient": -0.005929764705124816,
+      "abs_lr_coefficient": 0.005929764705124816,
+      "rf_importance": 0.0006997024960781744
+    },
+    {
+      "feature": "c_Central African Republic",
+      "lr_coefficient": 0.005172716836722436,
+      "abs_lr_coefficient": 0.005172716836722436,
+      "rf_importance": 0.013089259159422502
+    },
+    {
+      "feature": "c_Somalia",
+      "lr_coefficient": -0.004282476809585156,
+      "abs_lr_coefficient": 0.004282476809585156,
+      "rf_importance": 0.0015511298611567293
+    },
+    {
+      "feature": "c_Mali",
+      "lr_coefficient": -0.004224573866526382,
+      "abs_lr_coefficient": 0.004224573866526382,
+      "rf_importance": 0.0009871704148158367
+    },
+    {
+      "feature": "c_Lebanon",
+      "lr_coefficient": -0.004088605771985165,
+      "abs_lr_coefficient": 0.004088605771985165,
+      "rf_importance": 0.0007417982209837734
+    },
+    {
+      "feature": "ret_lag1",
+      "lr_coefficient": -0.0040057437004933395,
+      "abs_lr_coefficient": 0.0040057437004933395,
+      "rf_importance": 0.039984723428706584
+    },
+    {
+      "feature": "c_Congo, Rep.",
+      "lr_coefficient": -0.003918432086474245,
+      "abs_lr_coefficient": 0.003918432086474245,
+      "rf_importance": 0.0004772029139587146
+    },
+    {
+      "feature": "chg_3m",
+      "lr_coefficient": 0.003285711020922885,
+      "abs_lr_coefficient": 0.003285711020922885,
+      "rf_importance": 0.0499743781941433
+    },
+    {
+      "feature": "vol_12",
+      "lr_coefficient": -0.002984201417715095,
+      "abs_lr_coefficient": 0.002984201417715095,
+      "rf_importance": 0.06347350217168923
+    },
+    {
+      "feature": "c_Burundi",
+      "lr_coefficient": 0.002977715341495137,
+      "abs_lr_coefficient": 0.002977715341495137,
+      "rf_importance": 0.004935543877851699
+    },
+    {
+      "feature": "c_Mozambique",
+      "lr_coefficient": -0.0029095001060993305,
+      "abs_lr_coefficient": 0.0029095001060993305,
+      "rf_importance": 0.0011160841956407573
+    },
+    {
+      "feature": "month_sin",
+      "lr_coefficient": 0.0029033321611521374,
+      "abs_lr_coefficient": 0.0029033321611521374,
+      "rf_importance": 0.03246056114785833
+    },
+    {
+      "feature": "c_Myanmar",
+      "lr_coefficient": 0.002880666602737099,
+      "abs_lr_coefficient": 0.002880666602737099,
+      "rf_importance": 0.004252957197538814
+    },
+    {
+      "feature": "c_Gambia, The",
+      "lr_coefficient": -0.0028522380468614847,
+      "abs_lr_coefficient": 0.0028522380468614847,
+      "rf_importance": 0.0032232585917401726
+    },
+    {
+      "feature": "c_Yemen, Rep.",
+      "lr_coefficient": 0.002647735811236189,
+      "abs_lr_coefficient": 0.002647735811236189,
+      "rf_importance": 0.0029238773780183008
+    },
+    {
+      "feature": "c_Niger",
+      "lr_coefficient": -0.0022771658800155893,
+      "abs_lr_coefficient": 0.0022771658800155893,
+      "rf_importance": 0.0020113811195522618
+    },
+    {
+      "feature": "ret_lag2",
+      "lr_coefficient": -0.002127931515705781,
+      "abs_lr_coefficient": 0.002127931515705781,
+      "rf_importance": 0.04003135966227325
+    },
+    {
+      "feature": "intra_ret",
+      "lr_coefficient": -0.00203462460017164,
+      "abs_lr_coefficient": 0.00203462460017164,
+      "rf_importance": 0.05676695825234971
+    },
+    {
+      "feature": "range_pct",
+      "lr_coefficient": -0.001898939011616254,
+      "abs_lr_coefficient": 0.001898939011616254,
+      "rf_importance": 0.05161855909707003
+    },
+    {
+      "feature": "c_Nigeria",
+      "lr_coefficient": -0.0018457687533817776,
+      "abs_lr_coefficient": 0.0018457687533817776,
+      "rf_importance": 0.0024259400530032924
+    },
+    {
+      "feature": "vol_3",
+      "lr_coefficient": -0.0017318398117984583,
+      "abs_lr_coefficient": 0.0017318398117984583,
+      "rf_importance": 0.04736653960627069
+    },
+    {
+      "feature": "c_Syrian Arab Republic",
+      "lr_coefficient": 0.0017078539789639256,
+      "abs_lr_coefficient": 0.0017078539789639256,
+      "rf_importance": 0.0005892147704370901
+    },
+    {
+      "feature": "ret_lag3",
+      "lr_coefficient": -0.0015530780033179612,
+      "abs_lr_coefficient": 0.0015530780033179612,
+      "rf_importance": 0.04194264345653113
+    },
+    {
+      "feature": "c_Chad",
+      "lr_coefficient": 0.0013307372842394766,
+      "abs_lr_coefficient": 0.0013307372842394766,
+      "rf_importance": 0.004389525209603156
+    },
+    {
+      "feature": "c_Congo, Dem. Rep.",
+      "lr_coefficient": -0.0011203100120535671,
+      "abs_lr_coefficient": 0.0011203100120535671,
+      "rf_importance": 0.0020269695623007155
+    },
+    {
+      "feature": "vol_6",
+      "lr_coefficient": 0.0009940444847850384,
+      "abs_lr_coefficient": 0.0009940444847850384,
+      "rf_importance": 0.04502755751329323
+    },
+    {
+      "feature": "c_Guinea-Bissau",
+      "lr_coefficient": 0.000821825913776611,
+      "abs_lr_coefficient": 0.000821825913776611,
+      "rf_importance": 0.006050409384010737
+    },
+    {
+      "feature": "c_Burkina Faso",
+      "lr_coefficient": 0.00035206892131431355,
+      "abs_lr_coefficient": 0.00035206892131431355,
+      "rf_importance": 0.004751207554531362
+    },
+    {
+      "feature": "c_Haiti",
+      "lr_coefficient": -0.0001975006700813663,
+      "abs_lr_coefficient": 0.0001975006700813663,
+      "rf_importance": 0.0024873073906686457
+    },
+    {
+      "feature": "c_Liberia",
+      "lr_coefficient": 7.665451385053646e-05,
+      "abs_lr_coefficient": 7.665451385053646e-05,
+      "rf_importance": 0.0011637224292279922
+    },
+    {
+      "feature": "month_cos",
+      "lr_coefficient": -5.7087307458518874e-05,
+      "abs_lr_coefficient": 5.7087307458518874e-05,
+      "rf_importance": 0.020562322960402578
+    }
+  ]
+}

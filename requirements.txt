@@ -1,0 +1,7 @@
+# Versi library yang digunakan saat melatih dan menyimpan artefak .pkl
+# Catatan: Jika versi scikit-learn di lingkungan lain berbeda, jalankan ulang `python train.py`
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+joblib==1.5.3
+scipy==1.18.1
